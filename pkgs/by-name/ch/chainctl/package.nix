@@ -79,7 +79,7 @@ stdenvNoCC.mkDerivation (finalAttrs: {
   meta = {
     description = "Command-line interface for the Chainguard platform";
     homepage = "https://www.chainguard.dev/docs/platform/chainctl";
-    downloadPage = "https://dl.enforce.dev/chainctl/";
+    downloadPage = "https://www.chainguard.dev/docs/platform/chainctl-usage/how-to-install-chainctl";
     license = lib.licenses.unfree;
     sourceProvenance = with lib.sourceTypes; [ binaryNativeCode ];
     maintainers = with lib.maintainers; [ CodeCorrupt ];
